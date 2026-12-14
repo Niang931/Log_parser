@@ -11,15 +11,15 @@ dependencies = [
     "numpy>=2.5.5",
     "torch>=2.15.0",
     "tqdm>=4.66",
-    "fastapi>=0.165.1",
-    "uvicorn>=0.55.0",
-    "opentelemetry-proto>=1.45.3",
-    "sqlglot>=30.37.0",
-    "pymongo>=4.20.2",
+    "fastapi>=0.167.0",
+    "uvicorn>=0.56.0",
+    "opentelemetry-proto>=1.46.1",
+    "sqlglot>=30.40.0",
+    "pymongo>=4.20.3",
     "mcp>=2.3.0",
     "pydantic-settings>=2.16.4",
     "sentence-transformers>=6.3.0",
-    "langchain>=1.5.2",
+    "langchain>=1.6.0",
     "python-dotenv>=1.2.4",
 ]
 
@@ -29,19 +29,19 @@ logpipe = "logpipe.cli:main"
 [project.optional-dependencies]
 datadog = [
     "datadog>=0.56.0",
-    "ddtrace>=4.17.2",
+    "ddtrace>=4.17.3",
 ]
 
 [dependency-groups]
 dev = [
     "deepparse-artifact[test]",
     "pytest>=9.2.0",
-    "ruff>=0.17.6",
-    "hypothesis>=6.170.28",
+    "ruff>=0.17.7",
+    "hypothesis>=6.172.0",
     "types-tqdm>=4.70.0.20261122",
     "pytest-cov>=7.1.0",
     "datadog>=0.56.0",
-    "ddtrace>=4.17.2",
+    "ddtrace>=4.17.3",
 ]
 
 [tool.uv.sources]
